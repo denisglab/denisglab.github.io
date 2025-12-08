@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Denis G. Labonté</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(180deg, #1a1f3c, #27496d);
+      color: #e6e6e6;
+      line-height: 1.6;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #0d1226;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      color: #7ec8e3;
+      letter-spacing: 1px;
+      text-shadow: 0 0 10px rgba(126,200,227,0.5);
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: #8ee4ff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00eaff;
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.2em;
+      color: #a8e6ff;
+      margin-bottom: 20px;
+      text-shadow: 0 0 8px rgba(168,230,255,0.8);
+    }
+
+    /* BUTTON */
+    .button {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #081826;
+      border: 2px solid #4fd8ff;
+      color: #4fd8ff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.1em;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .button:hover {
+      background: #4fd8ff;
+      color: #081826;
+      box-shadow: 0 0 15px #4fd8ff;
+    }
+
+    /* PROJECT GRID */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .project {
+      background-color: #0f1b30;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0, 217, 255, 0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 20px rgba(0, 217, 255, 0.4);
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    /* CONTACT */
+    ul {
+      list-style: none;
+      padding: 0;
+      text-align: center;
+    }
+
+    ul li {
+      margin: 10px 0;
+    }
+
+    ul a {
+      color: #9bddff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    ul a:hover {
+      color: #00eaff;
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: #0d1226;
+      color: #7ec8e3;
+      margin-top: 40px;
+      border-top: 2px solid #113a53;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Denis-Gabriel Labonté</h1>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>À propos de moi</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Je suis level designer et narrative designer passionné par la création d'expériences immersives.
+      J’utilise Unreal Engine et Unity pour donner vie à des mondes narratifs riches et engageants.
+      Mon objectif est de rejoindre un studio créatif et de contribuer à des jeux mémorables.
+    </p>
+
+    <div style="text-align:center; margin-top:20px;">
+      <a href="Resume.pdf" class="button" target="_blank">dude</a>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Mes Projets</h2>
+
+    <div class="projects">
+      <div class="project">
+        <img src="images/projet1.jpg" alt="Capture du jeu GUN, shooter western développé sous Unreal Engine" />
+        <h3>GUN</h3>
+        <p>
+          Jeu de tir dans un univers western développé sur Unreal Engine.
+          Intègre du level design linéaire, du combat rapide et des puzzles environnementaux.
+        </p>
+      </div>
+
+      <div class="project">
+        <img src="images/projet2.jpg" alt="Capture du jeu Echoes of the Temple, puzzle FPS" />
+        <h3>Echoes of the Temple</h3>
+        <p>
+          Jeu de puzzle et exploration en vue FPS.
+          Basé sur l'utilisation d'un artefact donnant une capacité spéciale, influençant la navigation et la résolution d'énigmes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">Me contacter :</p>
+
+    <ul>
+      <li>Email : <a href="mailto:labontedenis3@gmail.com">labontedenis3@gmail.com</a></li>
+      <li>LinkedIn : <a href="https://linkedin.com/in/denis-gabriel-labonté-a1bab5345" target="_blank">Profil LinkedIn</a></li>
+      <li>Itch.io : <a href="https://denis-gabriel-labonte.itch.io" target="_blank">Mes projets Itch.io</a></li>
+      <li>Indeed : <a href="https://profile.indeed.com/" target="_blank">Profil Indeed</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Denis-Gabriel Labonté — Portfolio Level Design & Narrative Design.
+  </footer>
+
+</body>
+</html>

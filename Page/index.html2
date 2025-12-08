@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Étudiant en Jeux Vidéo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background-color: #0e0e0e;
+      color: #f0f0f0;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #00ffc8;
+    }
+
+    nav {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #ccc;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00ffc8;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      background-color: #1e1e1e;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .project h3 {
+      margin: 10px 0 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1a1a1a;
+      color: #777;
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #00ffc8;
+      color: #000;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    a.button:hover {
+      background-color: #00bfa6;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ton Nom</h1>
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>À propos de moi</h2>
+    <p>
+      Je suis étudiant en développement de jeux vidéo passionné par la création d'expériences immersives. J'utilise Unity, Unreal Engine, C#, Blender, et bien plus. Mon objectif est de rejoindre un studio créatif et de contribuer à des jeux mémorables.
+    </p>
+    <a href="cv.pdf" class="button" target="_blank">Voir mon CV</a>
+  </section>
+
+  <section id="projects">
+    <h2>Mes Projets</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="images/projet1.jpg" alt="Projet 1" />
+        <h3>Nom du Jeu 1</h3>
+        <p>Petit jeu de plateforme en 2D réalisé avec Unity. Mécaniques de saut, ennemis, et niveaux progressifs.</p>
+      </div>
+      <div class="project">
+        <img src="images/projet2.jpg" alt="Projet 2" />
+        <h3>Nom du Jeu 2</h3>
+        <p>Prototype de jeu de tir à la première personne dans Unreal Engine 5 avec système de score et AI.</p>
+      </div>
+      <!-- Ajoute d'autres projets ici -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Tu peux me contacter via :</p>
+    <ul>
+      <li>Email : <a href="mailto:tonmail@example.com">tonmail@example.com</a></li>
+      <li>LinkedIn : <a href="https://www.linkedin.com/in/tonprofil" target="_blank">tonprofil</a></li>
+      <li>GitHub : <a href="https://github.com/tonprofil" target="_blank">@tonprofil</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Ton Nom. Portfolio étudiant en jeux vidéo.
+  </footer>
+</body>
+</html>
